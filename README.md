@@ -1,9 +1,7 @@
-# 2026 APDM Sabrina
-
+# Deteksi Emosi Multimodal Menggunakan Integrasi Data Teks dan Audio Berbasis Deep Learning
 Project ini menjalankan klasifikasi emosi multimodal IEMOCAP menggunakan audio dan teks. Dataset dibaca dari tiga file parquet lokal, bukan dari Kaggle atau Google Colab.
 
 ## Struktur Folder
-
 ```text
 2026_apdm_sabrina/
 ├── data/
@@ -18,32 +16,6 @@ Project ini menjalankan klasifikasi emosi multimodal IEMOCAP menggunakan audio d
 ├── 01_multimodal_iemocap.ipynb
 ├── requirements.txt
 └── README.md
-```
-
-## Setup di VSCode Server
-
-```bash
-mkdir 2026_apdm_sabrina
-cd 2026_apdm_sabrina
-python -m venv .venv
-source .venv/bin/activate
-pip install --upgrade pip
-pip install -r requirements.txt
-python -m ipykernel install --user --name 2026_apdm_sabrina --display-name "Python (2026_apdm_sabrina)"
-```
-
-Masukkan tiga file parquet ke:
-
-```text
-data/raw/
-```
-
-Nama file yang diharapkan:
-
-```text
-train-00000-of-00003.parquet
-train-00001-of-00003.parquet
-train-00002-of-00003.parquet
 ```
 
 ## Label Emosi
@@ -89,5 +61,3 @@ total_runtime_seconds
 source .venv/bin/activate
 python -m src.train
 ```
-
-Atau buka `01_multimodal_iemocap.ipynb` di VSCode server dan jalankan cell secara berurutan.
